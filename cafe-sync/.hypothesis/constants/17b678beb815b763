@@ -1,0 +1,4 @@
+# file: C:\Users\fairc\dev\cofify\cafe-sync\recognizer\shazamio_recognizer.py
+# hypothesis_version: 6.151.9
+
+[1000, 'ERROR', 'INFO', 'album', 'matches', 'metadata', 'no_match', 'offset', 'sections', 'subtitle', 'text', 'title', 'track']

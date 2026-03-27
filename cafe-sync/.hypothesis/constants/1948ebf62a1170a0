@@ -1,0 +1,4 @@
+# file: C:\Users\fairc\dev\cofify\cafe-sync\spotify\auth.py
+# hypothesis_version: 6.151.9
+
+[200, 401, '/', '/auth', '/callback', '/login', '/status', '/token', 'Authorization', 'Content-Type', 'INFO', 'Not authenticated', 'access_token', 'auth', 'authorization_code', 'client_id', 'code', 'connected', 'expires_in', 'grant_type', 'redirect_uri', 'refresh_token', 'response_type', 'scope']

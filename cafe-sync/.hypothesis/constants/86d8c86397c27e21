@@ -1,0 +1,4 @@
+# file: C:\Users\fairc\dev\cofify\cafe-sync\listen.py
+# hypothesis_version: 6.151.9
+
+[401, 404, 503, '/listen', '/redetect', '/start', '/stop', 'ERROR', 'INFO', 'artist', 'audio_capture_failed', 'auth_error', 'detail', 'diff_ms', 'error', 'identifying', 'idle', 'listen', 'listening', 'matched', 'ms', 'no_match', 'ok', 'position_estimate', 'shazamio', 'status', 'title', 'track', 'track_not_found', 'uri']

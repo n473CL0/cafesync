@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+sounddevice
+numpy
+scipy
+shazamio
+httpx
+pytest
+pytest-asyncio
+hypothesis

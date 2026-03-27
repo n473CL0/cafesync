@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "name": "Sync Docs on Source Change",
+  "description": "When Python source files, config files, or other relevant project files are edited, ask the agent to update the README or /docs folder to reflect the changes.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "**/*.py",
+      "**/*.html",
+      "**/*.js",
+      "**/*.css",
+      "**/requirements.txt",
+      "**/.env.example"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A source file was just edited. Review the change and update the documentation accordingly — either in README.md (if it exists at the project root) or in the /docs folder (if one exists). Focus only on sections that are affected by the change, such as setup instructions, API endpoints, configuration options, or feature descriptions. Do not rewrite unrelated sections."
+  }
+}

@@ -1,0 +1,4 @@
+# file: C:\Users\fairc\dev\cofify\cafe-sync\spotify\search.py
+# hypothesis_version: 6.151.9
+
+[-1.0, 0.4, 'Authorization', 'album', 'artists', 'items', 'limit', 'name', 'preview_url', 'q', 'track', 'tracks', 'type', 'uri']

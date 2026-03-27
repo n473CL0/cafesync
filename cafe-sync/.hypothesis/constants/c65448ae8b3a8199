@@ -1,0 +1,4 @@
+# file: C:\Users\fairc\dev\cofify\cafe-sync\spotify\playback.py
+# hypothesis_version: 6.151.9
+
+[200, 300, 401, 503, '/adjust', '/device', '/pause', '/playback', '/resume', '/seek', 'Authorization', 'ERROR', 'INFO', 'auth_error', 'detail', 'device_id', 'error', 'ok', 'playback', 'playback_error', 'playback_position_ms', 'position_ms', 'sync_offset_ms']

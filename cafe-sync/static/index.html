@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe Sync</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ── Header ─────────────────────────────────────────────── -->
+  <header>
+    <h1>Cafe Sync</h1>
+    <p class="description">Hear venue music in sync through your headphones — identify the song, load it on Spotify, and fine-tune the timing.</p>
+  </header>
+
+  <!-- ── Auth section (always visible) ─────────────────────── -->
+  <section id="auth-section">
+    <div id="spotify-status" class="status-badge disconnected">Spotify: disconnected</div>
+    <a id="login-btn" href="/auth/login" class="btn btn-spotify">Connect Spotify</a>
+  </section>
+
+  <!-- ── App status indicator ───────────────────────────────── -->
+  <section id="status-section" class="hidden">
+    <div id="app-status" class="app-status idle">Status: <span id="status-text">idle</span></div>
+    <div id="error-message" class="error-message hidden"></div>
+  </section>
+
+  <!-- ── Listening panel ────────────────────────────────────── -->
+  <section id="listen-section" class="hidden">
+    <h2>Listening</h2>
+    <div class="btn-row">
+      <button id="start-btn" class="btn btn-primary">Start Listening</button>
+      <button id="stop-btn" class="btn btn-secondary" disabled>Stop Listening</button>
+    </div>
+  </section>
+
+  <!-- ── Track info card ────────────────────────────────────── -->
+  <section id="track-section" class="hidden">
+    <h2>Identified Track</h2>
+    <div class="track-card">
+      <img id="album-art" src="" alt="Album art" class="hidden" />
+      <div class="track-details">
+        <div id="track-title" class="track-title">—</div>
+        <div id="track-artist" class="track-artist">—</div>
+        <div id="track-confidence" class="track-confidence"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Playback controls ──────────────────────────────────── -->
+  <section id="playback-section" class="hidden">
+    <h2>Playback</h2>
+    <div class="btn-row">
+      <button id="play-btn" class="btn btn-primary">Play</button>
+      <button id="pause-btn" class="btn btn-secondary">Pause</button>
+      <button id="resume-btn" class="btn btn-secondary">Resume</button>
+    </div>
+    <div class="position-display">
+      Position: <span id="position-ms">0</span> ms &nbsp;|&nbsp;
+      Estimate: <span id="estimate-ms">—</span> ms
+      (<span id="estimate-confidence">—</span>)
+    </div>
+  </section>
+
+  <!-- ── Sync adjustment ────────────────────────────────────── -->
+  <section id="sync-section" class="hidden">
+    <h2>Sync Adjustment</h2>
+    <div class="btn-row sync-btns">
+      <button class="btn btn-sync" data-offset="-1000">−1000 ms</button>
+      <button class="btn btn-sync" data-offset="-500">−500 ms</button>
+      <button class="btn btn-sync" data-offset="-100">−100 ms</button>
+      <button class="btn btn-sync" data-offset="100">+100 ms</button>
+      <button class="btn btn-sync" data-offset="500">+500 ms</button>
+      <button class="btn btn-sync" data-offset="1000">+1000 ms</button>
+    </div>
+    <div class="sync-offset-display">
+      Sync offset: <span id="sync-offset-ms">0</span> ms
+    </div>
+    <button id="redetect-btn" class="btn btn-secondary hidden">Re-detect</button>
+  </section>
+
+  <!-- ── Debug panel ────────────────────────────────────────── -->
+  <section id="debug-section">
+    <h2>Debug Log</h2>
+    <pre id="debug-log"></pre>
+  </section>
+
+  <!-- ── Toast notification ────────────────────────────────────── -->
+  <div id="toast" class="toast hidden" role="alert" aria-live="polite">
+    <span id="toast-message"></span>
+    <button id="toast-dismiss" class="toast-dismiss" aria-label="Dismiss">✕</button>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
